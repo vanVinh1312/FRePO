@@ -1,0 +1,160 @@
+C:\Users\kunta\Desktop\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\kunta\Desktop\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\kunta\Desktop\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\kunta\Desktop\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+C:\Users\kunta\Desktop\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Memory.dll
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.MainMenu.resources
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\kunta\Desktop\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\bin\Release\net7.0-windows7.0\win-x64\Memory.dll
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.MainMenu.resources
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\kunta\Desktop\New folder (4)\New folder (3)\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Memory.dll
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.MainMenu.resources
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\kunta\Desktop\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Memory.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.MainMenu.resources
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\bin\Release\net7.0-windows7.0\win-x64\Memory.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.MainMenu.resources
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+D:\Visual Studio 2022\Templates\ProjectTemplates\C#\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\TERMINAL X INTERNAL V6\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.MainMenu.resources
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\ANIKA\Downloads\Compressed\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\GreaterTheory.otf
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Fonts\poppins.extrabold.otf
+C:\Users\ANIKA\Desktop\dark vvxfcx_2 fix\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.Form1.resources
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Fonts\poppins.extrabold.otf
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.Form1.resources
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\User\Downloads\Compressed\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Fonts\poppins.extrabold.otf
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.deps.json
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.AssemblyReference.cache
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\AotForms.Form1.resources
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.Properties.Resources.resources
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.GenerateResource.cache
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.AssemblyInfo.cs
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.dll
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\refint\Client.dll
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.pdb
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\ref\Client.dll
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\bin\Release\net7.0-windows7.0\win-x64\Helper.dll
+C:\Users\nargi\Downloads\c sharp imgui done\c sharp imgui\c sharp imgui\dark vvxfcx\AotForms\obj\Release\net7.0-windows7.0\win-x64\Client.csproj.Up2Date

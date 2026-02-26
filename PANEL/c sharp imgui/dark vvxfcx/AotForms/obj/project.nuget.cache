@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "XI/kEckQz+k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nargi\\Downloads\\c sharp imgui done\\c sharp imgui\\c sharp imgui\\dark vvxfcx\\AotForms\\Client.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nargi\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\clickabletransparentoverlay\\9.3.0\\clickabletransparentoverlay.9.3.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\dnne\\2.0.6\\dnne.2.0.6.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\guna.ui2.winforms\\2.0.4.7\\guna.ui2.winforms.2.0.4.7.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\imgui.net\\1.90.1.1\\imgui.net.1.90.1.1.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\7.0.20\\microsoft.dotnet.ilcompiler.7.0.20.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\microsoft.net.illink.analyzers\\7.0.100-1.23211.1\\microsoft.net.illink.analyzers.7.0.100-1.23211.1.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\microsoft.net.illink.tasks\\7.0.100-1.23211.1\\microsoft.net.illink.tasks.7.0.100-1.23211.1.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\sharpgen.runtime\\2.1.2-beta\\sharpgen.runtime.2.1.2-beta.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\sharpgen.runtime.com\\2.1.2-beta\\sharpgen.runtime.com.2.1.2-beta.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\sixlabors.imagesharp\\3.1.7\\sixlabors.imagesharp.3.1.7.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\system.buffers\\4.4.0\\system.buffers.4.4.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\system.codedom\\7.0.0\\system.codedom.7.0.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\system.management\\7.0.0\\system.management.7.0.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\system.numerics.vectors\\4.4.0\\system.numerics.vectors.4.4.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\4.4.0\\system.runtime.compilerservices.unsafe.4.4.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\vortice.d3dcompiler\\3.3.4\\vortice.d3dcompiler.3.3.4.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\vortice.direct3d11\\3.3.4\\vortice.direct3d11.3.3.4.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\vortice.directx\\3.3.4\\vortice.directx.3.3.4.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\vortice.dxgi\\3.3.4\\vortice.dxgi.3.3.4.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\vortice.mathematics\\1.7.2\\vortice.mathematics.1.7.2.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\winformscominterop\\0.5.0\\winformscominterop.0.5.0.nupkg.sha512",
+    "C:\\Users\\nargi\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\7.0.20\\runtime.win-x64.microsoft.dotnet.ilcompiler.7.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
